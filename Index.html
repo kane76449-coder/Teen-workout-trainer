@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teen Workout Trainer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>🏋️ Teen Workout Trainer</h1>
+        <p>Build Strength • Track Progress • Stay Healthy</p>
+    </header>
+
+    <div class="container">
+
+        <!-- Workout Generator -->
+        <div class="card">
+            <h2>Workout Generator</h2>
+
+            <button onclick="generateWorkout()">
+                Generate Workout
+            </button>
+
+            <p id="workoutResult"></p>
+        </div>
+
+        <!-- BMI Calculator -->
+        <div class="card">
+            <h2>BMI Calculator</h2>
+
+            <input
+                type="number"
+                id="weight"
+                placeholder="Weight (lbs)"
+            >
+
+            <input
+                type="number"
+                id="height"
+                placeholder="Height (inches)"
+            >
+
+            <button onclick="calculateBMI()">
+                Calculate BMI
+            </button>
+
+            <p id="bmiResult"></p>
+        </div>
+
+        <!-- Daily Fitness Tips -->
+        <div class="card">
+            <h2>Daily Fitness Tip</h2>
+
+            <button onclick="showTip()">
+                Get Tip
+            </button>
+
+            <p id="tipResult"></p>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>Teen Workout Trainer © 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+
+</body>
+</html>
